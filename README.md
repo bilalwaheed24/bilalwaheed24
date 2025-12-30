@@ -1,76 +1,18 @@
-# 💫 Bilal Waheed
+# 💫 About Me:
+🔭 I’m currently working on<br>Building and managing Kubernetes clusters, Docker Swarm environments, CI/CD pipelines, and cloud automation solutions.<br><br>👯 I’m looking to collaborate on<br>Open-source DevOps projects, cloud-native applications, CI/CD automation, and AI-powered infrastructure solutions.<br><br>🤝 I’m looking for help with<br>Designing scalable cloud architectures, improving DevOps workflows, and integrating AI voice agents with infrastructure.<br><br>🌱 I’m currently learning<br>Advanced Kubernetes concepts, Cloud Security best practices, AI-driven infrastructure automation, and Python for DevOps.<br><br>💬 Ask me about<br>Linux system administration, Docker, Kubernetes, CI/CD pipelines, cloud infrastructure, and automation.<br><br>⚡ Fun fact<br>I love automating repetitive tasks and turning complex infrastructure problems into simple solutions—powered by coffee ☕🚀<br><br>Skills & Tools<br><br>DevOps & Cloud: Linux System Administration, Docker, Kubernetes, CI/CD, Cloud Automation, AWS<br>Programming & Scripting: Python, Bash<br>Security: Information Security, Vulnerability Assessment, Ethical Hacking<br>Professional Skills: Team Collaboration, Problem-Solving, Continuous Learning
 
-**Junior DevOps Engineer | Linux, AWS, Docker, Kubernetes | CI/CD & Cloud Automation**  
 
-📍 Rawalpindi, Pakistan | Open to Opportunities in KSA & UAE  
-📧 thebilalwaheed@gmail.com | [LinkedIn](https://www.linkedin.com/in/bilal-waheed5354) | [GitHub](https://github.com/bilalwaheed24)  
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bilal-waheed5354) 
 
----
-
-## 🔭 I’m currently working on
-Kubernetes, Docker Swarm, CI/CD pipelines, and cloud automation projects.
-
-## 👯 I’m looking to collaborate on
-Open-source DevOps projects, cloud deployments, and AI-integrated infrastructures.
-
-## 🤝 I’m looking for help with
-Advanced cloud architecture, scalable DevOps workflows, and AI voice agent integrations.
-
-## 🌱 I’m currently learning
-Advanced Kubernetes, Cloud Security, AI for infrastructure automation, and Python-based DevOps tools.
-
-## 💬 Ask me about
-Linux administration, Docker, Kubernetes, Python, CI/CD, and cloud infrastructure.
-
-## ⚡ Fun fact
-I enjoy automating repetitive tasks, optimizing workflows, and turning coffee into efficient deployments! ☕💻
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=bilalwaheed24&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=bilalwaheed24&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=bilalwaheed24&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=bilalwaheed24&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🛠️ Skills & Tools
-- **DevOps & Cloud:** Linux System Administration, Docker, Kubernetes, CI/CD, Cloud Automation, AWS  
-- **Programming & Scripting:** Python, Bash  
-- **Cybersecurity:** Information Security, Vulnerability Assessment, Ethical Hacking  
-- **Soft Skills:** Team Collaboration, Problem-Solving, Mentorship  
-
----
-
-## 📂 Popular Repositories
-
-| Repository | Tech/Type | Description |
-|------------|-----------|-------------|
-| **centralgit** | Various | Code for learning DevOps tools and scripts. |
-| **my-docker-chat-app** | JavaScript | Dockerized chat application. |
-| **my-docker-chatapp** | JavaScript | Containerized JS chat app. |
-| **gpt** | JavaScript | AI / ChatGPT experimentation project. |
-| **two-tier-flask-app** | HTML / Flask | Two-tier Flask application. |
-| **django-notes-app** | Django | Forked Django project for note-taking. |
-
----
-
-## 📊 GitHub Stats
-
-![Bilal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bilalwaheed24&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bilalwaheed24&layout=compact&theme=radical)
-
----
-
-## 🏆 Achievements
-- Completed 1-year internship at **Al-Nafi E-Learning Pvt. Ltd** (Linux, Python, Cybersecurity).  
-- Completed 1-month **DevOps Internship at Cloudlem Pvt Ltd** (CI/CD, automation, cloud deployment).  
-- Successfully transitioned from IT Support Specialist → Junior DevOps Engineer at **IDRAK AI Ltd**.  
-- Deployed Kubernetes projects, containerized apps, and implemented CI/CD pipelines.  
-
----
-
-## 📈 Contribution Highlights
-- **SmartApp-CI-CD** – CI/CD pipeline project  
-- **k8s-nginx-beginner** – Kubernetes Nginx deployment  
-- 77 contributions in the last year  
-
----
-
-## 🌐 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bilal%20Waheed-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bilal-waheed5354)  
-[![GitHub](https://img.shields.io/badge/GitHub-bilalwaheed24-black?style=flat-square&logo=github)](https://github.com/bilalwaheed24)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
